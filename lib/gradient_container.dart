@@ -3,7 +3,10 @@ import 'package:material_ui/material_ui.dart';
 import './display_number.dart';
 
 class GradientContainer extends StatelessWidget {
-  const GradientContainer({super.key});
+  const GradientContainer(this.color1, this.color2, {super.key});
+
+  final Color color1;
+  final Color color2;
 
   @override
   Widget build(context) {
@@ -12,7 +15,7 @@ class GradientContainer extends StatelessWidget {
         gradient: LinearGradient(
           begin: Alignment.bottomRight,
           end: Alignment.topCenter,
-          colors: [Colors.red, Colors.blue],
+          colors: [color1, color2],
         ),
       ),
       child: Center(child: DisplayNumber()),
