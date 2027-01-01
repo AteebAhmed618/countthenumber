@@ -1,13 +1,12 @@
 import 'package:material_ui/material_ui.dart';
 
-import './gradient_container.dart';
+import './gradient_contianer.dart';
 
 void main() {
   runApp(
     MaterialApp(
-      home: Scaffold(
-        body: Column(children: [GradientContainer(Colors.red, Colors.blue)]),
-      ),
+      debugShowCheckedModeBanner: false,
+      home: Scaffold(body: GradientContianer(Colors.red, Colors.blue)),
     ),
   );
 }
