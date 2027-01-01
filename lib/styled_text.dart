@@ -1,0 +1,12 @@
+import 'package:material_ui/material_ui.dart';
+
+class StyledText extends StatelessWidget {
+  const StyledText(this.text, {super.key});
+
+  final String text;
+
+  @override
+  Widget build(context) {
+    return Text(text, style: TextStyle(fontSize: 42));
+  }
+}

@@ -1,5 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
+import './changing_number.dart';
+
 const startAlignment = Alignment.bottomRight;
 const endAlignment = Alignment.topCenter;
 
@@ -19,12 +21,7 @@ class GradientContianer extends StatelessWidget {
           colors: [color1, color2],
         ),
       ),
-      child: Center(
-        child: Text(
-          "Ateeb here!",
-          style: TextStyle(color: Colors.white, fontSize: 28),
-        ),
-      ),
+      child: Center(child: ChangingNumber()),
     );
   }
 }
